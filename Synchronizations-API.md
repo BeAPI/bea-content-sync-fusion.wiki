@@ -1,5 +1,3 @@
-# Synchronizations API
-
 It is possible to declare synchronizations from a plugin or the theme with the method: `BEA_CSF_Synchronizations::register`
 
 Example
