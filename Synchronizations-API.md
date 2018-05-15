@@ -5,6 +5,10 @@ Example
 ```
 add_action( 'plugins_loaded', 'init_bea_content_sync_fusion_register_medias', 11 );
 function init_bea_content_sync_fusion_register_medias() {
+	if ( ! class_exists( 'BEA_CSF_Synchronizations' ) ) {
+		return;
+	}
+
 	BEA_CSF_Synchronizations::register(
 		array(
 			'active'    => true,
