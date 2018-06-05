@@ -10,4 +10,4 @@ for url in $(wp site list --field=url --url="NETWORK_URL"); do wp content-sync-f
 ```
 
 We recommend to exec this task each minute : 
-*/1 * * * * 
+`*/1 * * * * `
