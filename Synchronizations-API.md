@@ -15,7 +15,7 @@ function init_bea_content_sync_fusion_register_medias() {
 			'label'     => 'Medias on network',
 			'post_type' => 'attachment',
 			'mode'      => 'auto', // manual OR auto
-			'status'    => 'publish', // publish OR pending
+			'status'    => 'publish', // publish OR pending OR user_selection
 			'emitters'  => array( 'all' ),
 			'receivers' => array( 'all' )
 		)
